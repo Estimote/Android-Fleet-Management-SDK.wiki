@@ -1,1 +1,1 @@
-Welcome to the Android-SDK wiki!
+Estimote SDK for Android
